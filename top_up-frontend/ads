@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>apalahTopUp - Top Up Game Terpercaya</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <style>
+
+    </style>
+</head>
+<body className="bg-gray-900 text-white min-h-screen flex flex-col">
+    <!-- Hero Section -->
+    <section className="flex items-center justify-center h-screen bg-gradient-to-br from-gray-800 via-purple-900 to-indigo-900">
+        <div className="text-center px-4">
+            <h1 className="text-5xl md:text-6xl font-bold mb-4">apalahTopUp</h1>
+            <p className="text-xl md:text-2xl mb-8 opacity-90">Solusi Top Up Game Tercepat & Terpercaya</p>
+            <button className="bg-purple-600 hover:bg-purple-700 text-white font-semibold py-3 px-8 rounded-full transition duration-300 transform hover:scale-105">
+                Mulai Top Up Sekarang
+            </button>
+        </div>
+    </section>
+
+    <!-- Game List Section -->
+    <section className="py-16 px-4 max-w-7xl mx-auto w-full">
+        <h2 className="text-3xl font-bold text-center mb-12">Daftar Game Populer</h2>
+        
+        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-6">
+            <!-- Game Item 1 -->
+            <div className="bg-gray-800 rounded-lg p-4 flex flex-col items-center hover:bg-gray-700 transition duration-300 cursor-pointer">
+                <img src="https://picsum.photos/seed/game1/80/80.jpg" alt="Mobile Legends" className="w-16 h-16 rounded-md mb-3">
+                <h3 className="font-medium text-sm">Mobile Legends</h3>
+            </div>
+            
+            <!-- Game Item 2 -->
+            <div className="bg-gray-800 rounded-lg p-4 flex flex-col items-center hover:bg-gray-700 transition duration-300 cursor-pointer">
+                <img src="https://picsum.photos/seed/game2/80/80.jpg" alt="Free Fire" className="w-16 h-16 rounded-md mb-3">
+                <h3 className="font-medium text-sm">Free Fire</h3>
+            </div>
+            
+            <!-- Game Item 3 -->
+            <div className="bg-gray-800 rounded-lg p-4 flex flex-col items-center hover:bg-gray-700 transition duration-300 cursor-pointer">
+                <img src="https://picsum.photos/seed/game3/80/80.jpg" alt="Genshin Impact" className="w-16 h-16 rounded-md mb-3">
+                <h3 className="font-medium text-sm">Genshin Impact</h3>
+            </div>
+            
+            <!-- Game Item 4 -->
+            <div className="bg-gray-800 rounded-lg p-4 flex flex-col items-center hover:bg-gray-700 transition duration-300 cursor-pointer">
+                <img src="https://picsum.photos/seed/game4/80/80.jpg" alt="PUBG Mobile" className="w-16 h-16 rounded-md mb-3">
+                <h3 className="font-medium text-sm">PUBG Mobile</h3>
+            </div>
+            
+            <!-- Game Item 5 -->
+            <div className="bg-gray-800 rounded-lg p-4 flex flex-col items-center hover:bg-gray-700 transition duration-300 cursor-pointer">
+                <img src="https://picsum.photos/seed/game5/80/80.jpg" alt="Arena of Valor" className="w-16 h-16 rounded-md mb-3">
+                <h3 className="font-medium text-sm">Arena of Valor</h3>
+            </div>
+            
+            <!-- Game Item 6 -->
+            <div className="bg-gray-800 rounded-lg p-4 flex flex-col items-center hover:bg-gray-700 transition duration-300 cursor-pointer">
+                <img src="https://picsum.photos/seed/game6/80/80.jpg" alt="Valorant" className="w-16 h-16 rounded-md mb-3">
+                <h3 className="font-medium text-sm">Valorant</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer className="mt-auto bg-gray-800 py-8 px-4">
+        <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div>
+                <h3 className="text-xl font-semibold mb-4">apalahTopUp</h3>
+                <p className="text-gray-400">Platform top up game terpercaya dengan harga murah dan proses cepat.</p>
+            </div>
+            
+            <div>
+                <h3 className="text-xl font-semibold mb-4">Kontak Kami</h3>
+                <ul className="space-y-2 text-gray-400">
+                    <li><i className="fas fa-envelope mr-2"></i> support@apalahtopup.com</li>
+                    <li><i className="fas fa-phone mr-2"></i> +62 123 456 7890</li>
+                    <li><i className="fas fa-map-marker-alt mr-2"></i> Jakarta, Indonesia</li>
+                </ul>
+            </div>
+            
+            <div>
+                <h3 className="text-xl font-semibold mb-4">Ikuti Kami</h3>
+                <div className="flex space-x-4">
+                    <a href="#" className="text-gray-400 hover:text-white transition duration-300"><i className="fab fa-facebook-f text-xl"></i></a>
+                    <a href="#" className="text-gray-400 hover:text-white transition duration-300"><i className="fab fa-twitter text-xl"></i></a>
+                    <a href="#" className="text-gray-400 hover:text-white transition duration-300"><i className="fab fa-instagram text-xl"></i></a>
+                    <a href="#" className="text-gray-400 hover:text-white transition duration-300"><i className="fab fa-discord text-xl"></i></a>
+                </div>
+            </div>
+        </div>
+        
+        <div className="border-t border-gray-700 mt-8 pt-6 text-center text-gray-400">
+            <p>&copy; 2023 apalahTopUp. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
